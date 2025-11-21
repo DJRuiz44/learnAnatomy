@@ -1,0 +1,40 @@
+:root {
+  font-family: "Inter", system-ui, sans-serif;
+  color: #0b1529;
+  background: #f6f7fb;
+}
+
+body {
+  margin: 0;
+}
+
+.layout {
+  width: min(800px, 90vw);
+  margin: 0 auto;
+  padding: 3rem 0 4rem;
+}
+
+header h1 {
+  margin-bottom: 0.4rem;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  font-size: 0.7rem;
+  color: #6d7a9a;
+}
+
+.card {
+  margin-top: 2rem;
+  background: #fff;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 10px 30px rgba(10, 30, 90, 0.1);
+}
+
+.card ul {
+  margin: 0.5rem 0 0;
+  padding-left: 1.2rem;
+  color: #3f4c6b;
+}

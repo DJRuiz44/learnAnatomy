@@ -1,0 +1,191 @@
+[
+  {
+    "id": "1",
+    "name": "Biceps Brachii",
+    "region": "Upper Arm",
+    "origin": "Coracoid process and supraglenoid tubercle of scapula",
+    "insertion": "Radial tuberosity and bicipital aponeurosis",
+    "action": "Flexes elbow, supinates forearm",
+    "innervation": "Musculocutaneous nerve"
+  },
+  {
+    "id": "2",
+    "name": "Triceps Brachii",
+    "region": "Upper Arm",
+    "origin": "Infraglenoid tubercle of scapula and posterior humerus",
+    "insertion": "Olecranon of ulna",
+    "action": "Extends elbow",
+    "innervation": "Radial nerve"
+  },
+  {
+    "id": "3",
+    "name": "Deltoid",
+    "region": "Shoulder",
+    "origin": "Clavicle, acromion, spine of scapula",
+    "insertion": "Deltoid tuberosity of humerus",
+    "action": "Abducts, flexes, and extends shoulder",
+    "innervation": "Axillary nerve"
+  },
+  {
+    "id": "4",
+    "name": "Pectoralis Major",
+    "region": "Chest",
+    "origin": "Clavicle, sternum, costal cartilages 1-6",
+    "insertion": "Greater tubercle of humerus",
+    "action": "Adducts and medially rotates humerus",
+    "innervation": "Medial and lateral pectoral nerves"
+  },
+  {
+    "id": "5",
+    "name": "Latissimus Dorsi",
+    "region": "Back",
+    "origin": "Spinous processes T7-L5, iliac crest, thoracolumbar fascia",
+    "insertion": "Intertubercular groove of humerus",
+    "action": "Extends, adducts, and medially rotates humerus",
+    "innervation": "Thoracodorsal nerve"
+  },
+  {
+    "id": "6",
+    "name": "Trapezius",
+    "region": "Back",
+    "origin": "External occipital protuberance, spinous processes C7-T12",
+    "insertion": "Clavicle, acromion, spine of scapula",
+    "action": "Elevates, retracts, rotates scapula",
+    "innervation": "Accessory nerve (CN XI)"
+  },
+  {
+    "id": "7",
+    "name": "Rectus Abdominis",
+    "region": "Abdomen",
+    "origin": "Pubic crest and symphysis",
+    "insertion": "Xiphoid process and costal cartilages 5-7",
+    "action": "Flexes vertebral column, compresses abdomen",
+    "innervation": "Thoracoabdominal nerves (T7-T11), subcostal nerve"
+  },
+  {
+    "id": "8",
+    "name": "External Oblique",
+    "region": "Abdomen",
+    "origin": "External surfaces of ribs 5-12",
+    "insertion": "Linea alba, pubic tubercle, anterior iliac crest",
+    "action": "Flexes and rotates trunk",
+    "innervation": "Thoracoabdominal nerves, subcostal nerve"
+  },
+  {
+    "id": "9",
+    "name": "Gluteus Maximus",
+    "region": "Hip/Thigh",
+    "origin": "Posterior ilium, sacrum, coccyx",
+    "insertion": "Gluteal tuberosity of femur, iliotibial tract",
+    "action": "Extends and laterally rotates hip",
+    "innervation": "Inferior gluteal nerve"
+  },
+  {
+    "id": "10",
+    "name": "Gluteus Medius",
+    "region": "Hip/Thigh",
+    "origin": "External surface of ilium",
+    "insertion": "Greater trochanter of femur",
+    "action": "Abducts and medially rotates hip",
+    "innervation": "Superior gluteal nerve"
+  },
+  {
+    "id": "11",
+    "name": "Quadriceps Femoris",
+    "region": "Thigh",
+    "origin": "Vastus lateralis, medialis, intermedius: femur; Rectus femoris: AIIS",
+    "insertion": "Tibial tuberosity via patellar ligament",
+    "action": "Extends knee; flexes hip (rectus femoris)",
+    "innervation": "Femoral nerve"
+  },
+  {
+    "id": "12",
+    "name": "Hamstrings",
+    "region": "Thigh",
+    "origin": "Ischial tuberosity",
+    "insertion": "Tibia (semimembranosus, semitendinosus), fibula (biceps femoris)",
+    "action": "Flexes knee, extends hip",
+    "innervation": "Sciatic nerve"
+  },
+  {
+    "id": "13",
+    "name": "Gastrocnemius",
+    "region": "Lower Leg",
+    "origin": "Medial and lateral condyles of femur",
+    "insertion": "Calcaneus via Achilles tendon",
+    "action": "Plantarflexes foot, flexes knee",
+    "innervation": "Tibial nerve"
+  },
+  {
+    "id": "14",
+    "name": "Soleus",
+    "region": "Lower Leg",
+    "origin": "Posterior tibia and fibula",
+    "insertion": "Calcaneus via Achilles tendon",
+    "action": "Plantarflexes foot",
+    "innervation": "Tibial nerve"
+  },
+  {
+    "id": "15",
+    "name": "Tibialis Anterior",
+    "region": "Lower Leg",
+    "origin": "Lateral condyle and tibial shaft",
+    "insertion": "Medial cuneiform and first metatarsal",
+    "action": "Dorsiflexes and inverts foot",
+    "innervation": "Deep fibular nerve"
+  },
+  {
+    "id": "16",
+    "name": "Serratus Anterior",
+    "region": "Chest/Back",
+    "origin": "Ribs 1-8",
+    "insertion": "Medial border of scapula",
+    "action": "Protracts and stabilizes scapula",
+    "innervation": "Long thoracic nerve"
+  },
+  {
+    "id": "17",
+    "name": "Brachialis",
+    "region": "Upper Arm",
+    "origin": "Anterior humerus",
+    "insertion": "Coronoid process and tuberosity of ulna",
+    "action": "Flexes elbow",
+    "innervation": "Musculocutaneous nerve"
+  },
+  {
+    "id": "18",
+    "name": "Pronator Teres",
+    "region": "Forearm",
+    "origin": "Medial epicondyle of humerus and coronoid process of ulna",
+    "insertion": "Lateral radius",
+    "action": "Pronates forearm, weakly flexes elbow",
+    "innervation": "Median nerve"
+  },
+  {
+    "id": "19",
+    "name": "Supinator",
+    "region": "Forearm",
+    "origin": "Lateral epicondyle of humerus, ulna",
+    "insertion": "Lateral radius",
+    "action": "Supinates forearm",
+    "innervation": "Radial nerve"
+  },
+  {
+    "id": "20",
+    "name": "Forearm Flexors (Group)",
+    "region": "Forearm",
+    "origin": "Medial epicondyle of humerus",
+    "insertion": "Various metacarpals and phalanges",
+    "action": "Flexes wrist and fingers",
+    "innervation": "Median and ulnar nerves"
+  },
+  {
+    "id": "21",
+    "name": "Forearm Extensors (Group)",
+    "region": "Forearm",
+    "origin": "Lateral epicondyle of humerus",
+    "insertion": "Various metacarpals and phalanges",
+    "action": "Extends wrist and fingers",
+    "innervation": "Radial nerve"
+  }
+]
